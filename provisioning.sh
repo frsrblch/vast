@@ -29,6 +29,7 @@ CHECKPOINT_MODELS=(
 
 UNET_MODELS=(
     "https://civitai.com/api/download/models/2259006?type=Model&format=SafeTensor&size=pruned&fp=fp8"
+    "https://huggingface.co/lodestones/Chroma1-HD/blob/main/Chroma1-HD.safetensors"
 )
 
 LORA_MODELS=(
